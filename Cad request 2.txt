@@ -1,0 +1,53 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My CAD Creator</title>
+
+<h1>MY CAD CREATOR</h1>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Sidebar -->
+        <div class="sidebar">
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Request</a></li>
+                <li><a href="#">Projects</a></li>
+                <li><a href="#">History</a></li>
+            </ul>
+        </div>
+
+        <!-- Main Content -->
+        <div class="main-content">
+            <!-- Banner -->
+            <header class="banner">
+                <h2>Project Request Information</h2>
+            </header>
+
+            <form class="cad-request-form" action="#" method="POST" enctype="multipart/form-data">
+                <label for="requester">Requester:</label>
+                <input type="text" id="requester" name="requester" required>
+<br>
+                <label for="project-name">Project Name:</label>
+                <input type="text" id="project-name" name="project-name" required>
+<br>
+                <label for="revision-contents">Revision Contents:</label>
+                <textarea id="revision-contents" name="revision-contents" required></textarea>
+<br>
+                <label for="deadline">Deadline:</label>
+                <input type="date" id="deadline" name="deadline" required>
+<br>
+                <label for="file-upload">Upload File:</label>
+                <input type="file" id="file-upload" name="file-upload">
+<br>
+                <button type="submit" class="submit-btn">Submit</button>
+            </form>
+        </div>
+    </div>
+</body>
+</html>
